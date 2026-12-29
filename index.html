@@ -6,6 +6,53 @@
   <title>Magic Tours Planner — Magia a Tu Manera</title>
   <meta name="description" content="Tu planificador autorizado de vacaciones Disney. Especializados en familias latinas, grupos, quinceañeras, bodas y eventos especiales en Walt Disney World." />
 
+  <link rel="canonical" href="https://magictoursplanner.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://magictoursplanner.com/" />
+  <meta property="og:title" content="Magic Tours Planner — Magia a Tu Manera" />
+  <meta property="og:description" content="Tu planificador autorizado de vacaciones Disney. Especializados en familias latinas, grupos, quinceañeras, bodas y eventos especiales en Walt Disney World." />
+  <meta property="og:image" content="https://magictoursplanner.com/brand_assets/Magic%20Kingdom%20Picture.jpg" />
+  <meta property="og:locale" content="es_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Magic Tours Planner",
+  "url": "https://magictoursplanner.com/",
+  "description": "Planificación de vacaciones a Disney y Universal Orlando en español para familias y grupos.",
+  "telephone": "+1-407-670-5462",
+  "email": "info@magictoursplanner.com",
+  "image": "https://magictoursplanner.com/brand_assets/Magic%20Kingdom%20Picture.jpg",
+  "knowsLanguage": [
+    "es",
+    "en"
+  ],
+  "areaServed": "US",
+  "sameAs": [
+    "https://instagram.com/magictoursplanner"
+  ]
+}
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2142299013156652');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=2142299013156652&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -489,7 +536,8 @@
 <body>
 
 <!-- ══════════ WHATSAPP BUBBLE ══════════ -->
-<a href="https://wa.me/14076705462" target="_blank" rel="noopener" class="wa-bubble" title="WhatsApp">
+<a href="https://wa.me/14076705462" target="_blank" rel="noopener" class="wa-bubble" title="WhatsApp"
+   onclick="if(typeof fbq==='function'){fbq('track','Contact');}">
   <i class="fab fa-whatsapp"></i>
 </a>
 
@@ -736,7 +784,7 @@ See
   <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
     <div>
       <div class="text-3xl font-bold" style="color:#7C3AED;">
-        <span class="counter" data-target="500" data-suffix="+">0</span>
+        <span class="counter" data-target="50" data-suffix="+">0</span>
       </div>
       <div class="text-sm text-gray-500 mt-1" data-es="Familias Felices" data-en="Happy Families">Familias Felices</div>
     </div>
@@ -1187,9 +1235,9 @@ See
       <h2 class="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-4"
           data-es="Lo Que Dicen Nuestras Familias" data-en="What Our Families Say">Lo Que Dicen Nuestras Familias</h2>
       <p class="text-gray-500 max-w-lg mx-auto"
-         data-es="Más de 500 familias han vivido la magia Disney con nosotros."
-         data-en="More than 500 families have experienced the Disney magic with us.">
-        Más de 500 familias han vivido la magia Disney con nosotros.
+         data-es="Más de 50 familias han vivido la magia Disney con nosotros."
+         data-en="More than 50 families have experienced the Disney magic with us.">
+        Más de 50 familias han vivido la magia Disney con nosotros.
       </p>
     </div>
 
@@ -1401,6 +1449,13 @@ See
                     data-placeholder-en="Describe your ideal trip, preferred dates, special celebrations..."></textarea>
         </div>
 
+        <input type="text" id="f-company" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;" />
+
+        <label class="flex items-start gap-3 mb-5 text-sm text-gray-500 cursor-pointer">
+          <input type="checkbox" id="f-offers" class="mt-1" />
+          <span data-es="Quiero recibir ofertas y consejos de viaje por WhatsApp o correo. Puedo cancelar cuando quiera." data-en="I want to receive travel offers and tips by WhatsApp or email. I can cancel anytime.">Quiero recibir ofertas y consejos de viaje por WhatsApp o correo. Puedo cancelar cuando quiera.</span>
+        </label>
+
         <button type="submit" class="btn-primary w-full justify-center !text-base !py-4"
                 data-es="Enviar mi solicitud" data-en="Send my request">
           Enviar mi solicitud
@@ -1440,7 +1495,8 @@ See
       </p>
       <div class="flex flex-wrap items-center justify-center gap-6">
         <a href="https://wa.me/14076705462" target="_blank" rel="noopener"
-           class="flex items-center gap-2 text-sm font-semibold text-green-600 hover:text-green-700 transition-colors">
+           class="flex items-center gap-2 text-sm font-semibold text-green-600 hover:text-green-700 transition-colors"
+           onclick="if(typeof fbq==='function'){fbq('track','Contact');}">
           <i class="fab fa-whatsapp text-xl"></i> WhatsApp
         </a>
         <a href="mailto:info@magictoursplanner.com"
@@ -1475,10 +1531,7 @@ See
           Tu planificador autorizado de vacaciones Disney. Especializados en familias latinas, grupos y eventos especiales. Magia a Tu Manera.
         </p>
         <div class="flex gap-3">
-          <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white/65 hover:text-white transition-all text-sm"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white/65 hover:text-white transition-all text-sm"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white/65 hover:text-white transition-all text-sm"><i class="fab fa-tiktok"></i></a>
-          <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white/65 hover:text-white transition-all text-sm"><i class="fab fa-youtube"></i></a>
+          <a href="https://instagram.com/magictoursplanner" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white/65 hover:text-white transition-all text-sm"><i class="fab fa-instagram"></i></a>
         </div>
       </div>
 
@@ -1522,6 +1575,7 @@ See
          data-en="© 2026 Magic Tours Planner. All rights reserved.">
         © 2026 Magic Tours Planner. Todos los derechos reservados.
       </p>
+      <p class="text-white/35 text-xs"><a href="privacidad.html" class="underline hover:text-white" data-es="Privacidad" data-en="Privacy">Privacidad</a> · <a href="terminos.html" class="underline hover:text-white" data-es="Términos" data-en="Terms">Términos</a></p>
       <p class="text-white/25 text-xs italic"
          data-es="Magic Tours Planner no está afiliado con The Walt Disney Company."
          data-en="Magic Tours Planner is not affiliated with The Walt Disney Company.">
@@ -1687,7 +1741,7 @@ function handleForm(e) {
   const ok   = document.getElementById('form-ok');
 
   // Collect field values (DOM order: name, phone, email, travelers select, tripType select, date, textarea)
-  const fields    = form.querySelectorAll('input, select, textarea');
+  const fields    = form.querySelectorAll('input:not(#f-company):not(#f-offers), select, textarea');
   const name      = fields[0].value.trim();
   const phone     = fields[1].value.trim();
   const email     = fields[2].value.trim();
@@ -1711,6 +1765,21 @@ function handleForm(e) {
 
   const waUrl = 'https://wa.me/14076705462?text=' + encodeURIComponent(parts);
   document.getElementById('wa-btn').href = waUrl;
+
+  if (typeof fbq === 'function') fbq('track', 'Lead');
+
+  // Save the lead in HighLevel. keepalive lets it finish even if the tab changes; WhatsApp never waits on it.
+  fetch('/api/lead', {
+    method: 'POST',
+    keepalive: true,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      name, phone, email, travelers, tripType, date, message,
+      lang: document.documentElement.lang,
+      offers: document.getElementById('f-offers').checked,
+      company: document.getElementById('f-company').value,
+    }),
+  }).catch(() => {});
 
   // Open WhatsApp automatically
   window.open(waUrl, '_blank');
