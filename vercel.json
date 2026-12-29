@@ -1,7 +1,32 @@
 {
   "redirects": [
-    { "source": "/", "has": [{ "type": "host", "value": "www.magictoursplanner.com" }], "destination": "https://magictoursplanner.com/", "permanent": true },
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.magictoursplanner.com" }], "destination": "https://magictoursplanner.com/:path*", "permanent": true }
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.magictoursplanner.com"
+        }
+      ],
+      "destination": "https://magictoursplanner.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.magictoursplanner.com"
+        }
+      ],
+      "destination": "https://magictoursplanner.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/viajar-a-disney-desde-venezuela.html",
+      "destination": "/viajar-a-disney-desde-latinoamerica.html",
+      "permanent": true
+    }
   ],
   "headers": [
     {
