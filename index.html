@@ -3,27 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Magic Tours Planner — Magia a Tu Manera</title>
-  <meta name="description" content="Tu planificador autorizado de vacaciones Disney. Especializados en familias latinas, grupos, quinceañeras, bodas y eventos especiales en Walt Disney World." />
+  <title>Disney en español para familias latinas | Magic Tours Planner</title>
+  <meta name="description" content="Planificamos tu viaje a Disney y Universal Orlando en español. Cotización gratis, 10 años de experiencia y depósito Disney de $200. Más de 50 familias." />
 
   <link rel="canonical" href="https://magictoursplanner.com/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://magictoursplanner.com/" />
-  <meta property="og:title" content="Magic Tours Planner — Magia a Tu Manera" />
-  <meta property="og:description" content="Tu planificador autorizado de vacaciones Disney. Especializados en familias latinas, grupos, quinceañeras, bodas y eventos especiales en Walt Disney World." />
-  <meta property="og:image" content="https://magictoursplanner.com/brand_assets/Magic%20Kingdom%20Picture.jpg" />
+  <meta property="og:title" content="Disney en español para familias latinas | Magic Tours Planner" />
+  <meta property="og:description" content="Planificamos tu viaje a Disney y Universal Orlando en español. Cotización gratis, 10 años de experiencia y depósito Disney de $200. Más de 50 familias." />
+  <meta property="og:image" content="https://magictoursplanner.com/brand_assets/magic-kingdom-og.jpg" />
   <meta property="og:locale" content="es_US" />
   <meta name="twitter:card" content="summary_large_image" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TravelAgency",
+  "@id": "https://magictoursplanner.com/#agency",
   "name": "Magic Tours Planner",
   "url": "https://magictoursplanner.com/",
   "description": "Planificación de vacaciones a Disney y Universal Orlando en español para familias y grupos.",
   "telephone": "+1-407-670-5462",
   "email": "info@magictoursplanner.com",
-  "image": "https://magictoursplanner.com/brand_assets/Magic%20Kingdom%20Picture.jpg",
+  "image": "https://magictoursplanner.com/brand_assets/magic-kingdom-og.jpg",
   "knowsLanguage": [
     "es",
     "en"
@@ -61,20 +62,6 @@
   <!-- Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <!-- Tailwind -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            heading: ['Playfair Display', 'serif'],
-            body: ['Inter', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
 
   <style>
     /* ── Brand tokens ── */
@@ -178,7 +165,7 @@
         /* Dark overlay over photo */
         linear-gradient(168deg, rgba(7,5,21,0.82) 0%, rgba(16,8,48,0.76) 35%, rgba(12,15,56,0.76) 65%, rgba(6,9,16,0.90) 100%),
         /* Magic Kingdom photo base */
-        url('brand_assets/Magic Kingdom Picture.jpg') center/cover no-repeat;
+        url('brand_assets/magic-kingdom-hero.webp') center/cover no-repeat;
       position: relative; overflow: hidden;
     }
     /* Subtle architectural texture overlay */
@@ -531,7 +518,10 @@
 
     /* ── Divider wave ── */
     .wave-top { display: block; margin-bottom: -1px; }
+    #nosotros h3 { color: #fff; }
+    @media (max-width: 767px) { section.hero-bg { padding-top: 150px; } }
   </style>
+  <link rel="stylesheet" href="tailwind.css" />
 </head>
 <body>
 
@@ -549,9 +539,9 @@
     <!-- Logo -->
     <a href="#" class="flex-shrink-0">
       <img id="nav-logo"
-           src="brand_assets/MAgic Logo en rgb-01.png"
+           src="brand_assets/logo-web.png" width="147" height="110"
            alt="Magic Tours Planner" class="h-[110px] object-contain"
-           crossorigin="anonymous" />
+           />
     </a>
 
     <!-- Desktop links -->
@@ -560,6 +550,7 @@
       <a href="#nosotros"  class="nav-link" data-es="Nosotros"       data-en="About Us"      >Nosotros</a>
       <a href="#grupos"          class="nav-link" data-es="Grupos & Eventos" data-en="Groups & Events">Grupos & Eventos</a>
       <a href="payment-plans.html" class="nav-link" data-es="Planes de Pago"  data-en="Payment Plans" >Planes de Pago</a>
+      <a href="guias.html" class="nav-link" data-es="Guías" data-en="Guides">Guías</a>
       <a href="#contacto"          class="nav-link" data-es="Contacto"       data-en="Contact"       >Contacto</a>
 
       <!-- Language toggle -->
@@ -587,8 +578,11 @@
   <div id="mob-menu">
     <a href="#servicios" onclick="closeMob()" data-es="Servicios"       data-en="Services"       >Servicios</a>
     <a href="#nosotros"  onclick="closeMob()" data-es="Nosotros"        data-en="About Us"       >Nosotros</a>
-See
-    <div class="pt-3 border-t border-purple-100">
+    <a href="#grupos" onclick="closeMob()" data-es="Grupos &amp; Eventos" data-en="Groups &amp; Events">Grupos &amp; Eventos</a>
+    <a href="payment-plans.html" data-es="Planes de Pago" data-en="Payment Plans">Planes de Pago</a>
+    <a href="guias.html" data-es="Guías de Disney" data-en="Disney Guides (Spanish)">Guías de Disney</a>
+    <a href="#contacto" onclick="closeMob()" data-es="Contacto" data-en="Contact">Contacto</a>
+<div class="pt-3 border-t border-purple-100">
       <a href="#contacto" onclick="closeMob()" class="btn-primary w-full justify-center !text-sm"
          data-es="Cotización Gratis" data-en="Free Quote">Cotización Gratis</a>
     </div>
@@ -685,7 +679,7 @@ See
 
       <!-- ── Set 1 ── -->
       <div class="hero-park-card">
-        <img src="brand_assets/Magic Kingdom Picture.jpg" alt="Magic Kingdom" loading="lazy" />
+        <img src="brand_assets/magic-kingdom-card.webp" alt="Castillo de Magic Kingdom" loading="lazy" />
         <div class="park-label">Magic Kingdom</div>
       </div>
       <div class="hero-park-card">
@@ -727,7 +721,7 @@ See
 
       <!-- ── Set 2 (duplicate for seamless loop) ── -->
       <div class="hero-park-card">
-        <img src="brand_assets/Magic Kingdom Picture.jpg" alt="Magic Kingdom" loading="lazy" />
+        <img src="brand_assets/magic-kingdom-card.webp" alt="Castillo de Magic Kingdom" loading="lazy" />
         <div class="park-label">Magic Kingdom</div>
       </div>
       <div class="hero-park-card">
@@ -796,9 +790,9 @@ See
     </div>
     <div>
       <div class="text-3xl font-bold" style="color:#7C3AED;">
-        <i class="fas fa-star" style="color:#F59E0B; font-size: 20px;"></i> <span class="counter" data-target="5" data-suffix=".0">0</span>
+        ES · EN
       </div>
-      <div class="text-sm text-gray-500 mt-1" data-es="Calificación Promedio" data-en="Average Rating">Calificación Promedio</div>
+      <div class="text-sm text-gray-500 mt-1" data-es="Atención Bilingüe" data-en="Bilingual Service">Atención Bilingüe</div>
     </div>
     <div>
       <div class="text-3xl font-bold" style="color:#7C3AED;">✓ Auth.</div>
@@ -849,9 +843,9 @@ See
         <h3 class="text-xl font-bold text-gray-900 mb-3"
             data-es="Magic VIP Tours" data-en="Magic VIP Tours">Magic VIP Tours</h3>
         <p class="text-gray-500 text-sm leading-relaxed mb-5"
-           data-es="Guías expertos, salta filas y vive Disney como nunca antes. La experiencia premium para tu familia."
-           data-en="Expert guides, skip lines and experience Disney like never before. The premium experience for your family.">
-          Guías expertos, salta filas y vive Disney como nunca antes. La experiencia premium para tu familia.
+           data-es="Acompañamiento experto para vivir Disney como nunca antes. La experiencia premium para tu familia."
+           data-en="Expert support to experience Disney like never before. The premium experience for your family.">
+          Acompañamiento experto para vivir Disney como nunca antes. La experiencia premium para tu familia.
         </p>
         <a href="#contacto" class="text-sm font-bold" style="color:#7C3AED;"
            data-es="Cotizar →" data-en="Get a quote →">Cotizar →</a>
@@ -878,9 +872,9 @@ See
         <h3 class="text-xl font-bold text-gray-900 mb-3"
             data-es="Reservas de Hotel" data-en="Hotel Bookings">Reservas de Hotel</h3>
         <p class="text-gray-500 text-sm leading-relaxed mb-5"
-           data-es="Los mejores hoteles Disney Resort al mejor precio. Acceso a tarifas exclusivas y habitaciones con temática."
-           data-en="The best Disney Resort hotels at the best price. Access to exclusive rates and themed rooms.">
-          Los mejores hoteles Disney Resort al mejor precio. Acceso a tarifas exclusivas y habitaciones con temática.
+           data-es="Hoteles Disney Resort según tu presupuesto, con las ofertas vigentes que apliquen y habitaciones con temática."
+           data-en="Disney Resort hotels that fit your budget, with any current offers that apply and themed rooms.">
+          Hoteles Disney Resort según tu presupuesto, con las ofertas vigentes que apliquen y habitaciones con temática.
         </p>
         <a href="#contacto" class="text-sm font-bold" style="color:#7C3AED;"
            data-es="Cotizar →" data-en="Get a quote →">Cotizar →</a>
@@ -907,9 +901,9 @@ See
         <h3 class="text-xl font-bold text-gray-900 mb-3"
             data-es="Paquetes Vacacionales" data-en="Vacation Packages">Paquetes Vacacionales</h3>
         <p class="text-gray-500 text-sm leading-relaxed mb-5"
-           data-es="Hotel, boletos, restaurantes y más en un solo paquete sin estrés. Todo incluido y sin sorpresas."
-           data-en="Hotel, tickets, restaurants and more in one stress-free package. All-inclusive with no surprises.">
-          Hotel, boletos, restaurantes y más en un solo paquete sin estrés. Todo incluido y sin sorpresas.
+           data-es="Hotel, boletos, restaurantes y más en un solo paquete sin estrés. Te explicamos qué incluye antes de pagar."
+           data-en="Hotel, tickets, restaurants and more in one stress-free package. We explain what is included before you pay.">
+          Hotel, boletos, restaurantes y más en un solo paquete sin estrés. Te explicamos qué incluye antes de pagar.
         </p>
         <a href="#contacto" class="text-sm font-bold" style="color:#7C3AED;"
            data-es="Cotizar →" data-en="Get a quote →">Cotizar →</a>
@@ -1043,8 +1037,8 @@ See
 
       <div class="usp-card reveal glass-panel glass-panel-hover" style="border-radius: 18px; padding: 28px 20px; text-align: center; transition: background .3s, border-color .3s;">
         <div class="text-4xl mb-4 text-purple-400"><i class="fas fa-trophy"></i></div>
-        <h3 class="font-bold text-lg mb-2" data-es="Autorizado por Disney" data-en="Authorized by Disney">Autorizado por Disney</h3>
-        <p class="text-white/55 text-sm" data-es="Planificador oficial de vacaciones Disney." data-en="Official Disney vacation planner.">Planificador oficial de vacaciones Disney.</p>
+        <h3 class="font-bold text-lg mb-2" data-es="Planificadora Autorizada" data-en="Authorized Planner">Planificadora Autorizada</h3>
+        <p class="text-white/55 text-sm" data-es="10 años de experiencia y especialista certificada de Universal Orlando." data-en="10 years of experience and certified Universal Orlando specialist.">10 años de experiencia y especialista certificada de Universal Orlando.</p>
       </div>
 
       <div class="usp-card reveal glass-panel glass-panel-hover" style="transition-delay:.08s; border-radius: 18px; padding: 28px 20px; text-align: center; transition: background .3s, border-color .3s;">
@@ -1304,7 +1298,7 @@ See
 
     <!-- Featured Review with Family Photo -->
     <div class="reveal mt-10" style="max-width:760px;margin:40px auto 0;background:rgba(255,255,255,0.92);border:1px solid rgba(124,58,237,0.15);border-radius:20px;box-shadow:0 8px 40px rgba(124,58,237,0.10);padding:28px 28px;display:flex;gap:28px;align-items:center;flex-wrap:wrap;">
-      <img src="brand_assets/heidi family.jpeg" alt="Familia Heidy — Clientes Magic Tours Planner"
+      <img src="brand_assets/heidi family.jpeg" alt="Familia de Heidy, clientes de Magic Tours Planner" loading="lazy" width="220" height="220"
            style="width:220px;height:220px;object-fit:cover;border-radius:16px;flex-shrink:0;box-shadow:0 4px 20px rgba(0,0,0,0.12);" />
       <div style="flex:1;min-width:240px;">
         <div class="flex items-center gap-2 mb-3">
@@ -1350,9 +1344,9 @@ See
     </h2>
 
     <p class="text-white/65 text-lg max-w-2xl mx-auto mb-10 leading-relaxed"
-       data-es="Una sola reserva de grupo puede ser 5–20x más valiosa que una reserva individual. Nuestro equipo coordina grupos de 10 a 100+ personas — quinceañeras, bodas, torneos y reuniones familiares."
-       data-en="A single group booking can be 5–20x more valuable than an individual booking. Our team coordinates groups from 10 to 100+ people — quinceañeras, weddings, tournaments, and family reunions.">
-      Una sola reserva de grupo puede ser 5–20x más valiosa que una reserva individual. Nuestro equipo coordina grupos de 10 a 100+ personas — quinceañeras, bodas, torneos y reuniones familiares.
+       data-es="Nuestro equipo coordina grupos de 10 a 100+ personas — quinceañeras, bodas, torneos y reuniones familiares."
+       data-en="Our team coordinates groups from 10 to 100+ people — quinceañeras, weddings, tournaments, and family reunions.">
+      Nuestro equipo coordina grupos de 10 a 100+ personas — quinceañeras, bodas, torneos y reuniones familiares.
     </p>
 
     <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1365,6 +1359,20 @@ See
             data-en="No commitment · Response within 24 hours">
         Sin compromiso · Respuesta en 24 horas
       </span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ GUIDES ══════════ -->
+<section class="py-16 px-4">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="font-heading text-3xl md:text-4xl font-bold text-gray-900 mb-8" data-es="Planea tu viaje: guías en español" data-en="Plan your trip: guides in Spanish">Planea tu viaje: guías en español</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <a href="disney-cuanto-cuesta-2027.html" class="glass-panel" style="display:block;border-radius:16px;padding:18px 20px;"><span class="font-bold" style="color:#5B21B6;" data-es="Cuánto cuesta Disney en 2027" data-en="How much Disney costs in 2027 (Spanish)">Cuánto cuesta Disney en 2027</span></a>
+      <a href="mejores-fechas-disney-2027.html" class="glass-panel" style="display:block;border-radius:16px;padding:18px 20px;"><span class="font-bold" style="color:#5B21B6;" data-es="Mejores y peores fechas para Disney 2027" data-en="Best and worst 2027 dates (Spanish)">Mejores y peores fechas para Disney 2027</span></a>
+      <a href="guia-primera-vez-disney.html" class="glass-panel" style="display:block;border-radius:16px;padding:18px 20px;"><span class="font-bold" style="color:#5B21B6;" data-es="Guía para ir a Disney por primera vez" data-en="First-time guide (Spanish)">Guía para ir a Disney por primera vez</span></a>
+      <a href="viajar-a-disney-desde-venezuela.html" class="glass-panel" style="display:block;border-radius:16px;padding:18px 20px;"><span class="font-bold" style="color:#5B21B6;" data-es="Disney desde Venezuela y Latinoamérica" data-en="Disney from Venezuela and LatAm (Spanish)">Disney desde Venezuela y Latinoamérica</span></a>
+      <a href="preguntas-frecuentes.html" class="glass-panel" style="display:block;border-radius:16px;padding:18px 20px;"><span class="font-bold" style="color:#5B21B6;" data-es="Preguntas frecuentes" data-en="FAQ (Spanish)">Preguntas frecuentes</span></a>
     </div>
   </div>
 </section>
@@ -1528,9 +1536,9 @@ See
       <!-- Brand column -->
       <div class="md:col-span-2">
         <img id="footer-logo"
-             src="brand_assets/MAgic Logo en rgb-01.png"
+             src="brand_assets/logo-web.png" width="128" height="96"
              alt="Magic Tours Planner" class="h-24 object-contain mb-4"
-             crossorigin="anonymous" />
+             />
         <p class="text-white/55 text-sm leading-relaxed max-w-sm mb-6"
            data-es="Tu planificador autorizado de vacaciones Disney. Especializados en familias latinas, grupos y eventos especiales. Magia a Tu Manera."
            data-en="Your authorized Disney vacation planner. Specialized in Latino families, groups, and special events. Magic Your Way.">
@@ -1551,6 +1559,7 @@ See
           <li><a href="#servicios" class="text-white/50 hover:text-white transition-colors" data-es="Paquetes Vacacionales" data-en="Vacation Packages">Paquetes Vacacionales</a></li>
           <li><a href="#servicios" class="text-white/50 hover:text-white transition-colors" data-es="Boletos de Parques" data-en="Park Tickets">Boletos de Parques</a></li>
           <li><a href="#grupos" class="text-white/50 hover:text-white transition-colors" data-es="Grupos & Eventos" data-en="Groups & Events">Grupos & Eventos</a></li>
+          <li><a href="guias.html" class="text-white/50 hover:text-white transition-colors" data-es="Guías de Disney" data-en="Disney Guides">Guías de Disney</a></li>
         </ul>
       </div>
 
@@ -1593,38 +1602,6 @@ See
 
 <!-- ══════════ SCRIPTS ══════════ -->
 <script>
-// ── Remove white background from logo PNGs ─────────────────────────────
-function removeWhiteBg(img) {
-  try {
-    const c = document.createElement('canvas');
-    const ctx = c.getContext('2d');
-    c.width  = img.naturalWidth;
-    c.height = img.naturalHeight;
-    ctx.drawImage(img, 0, 0);
-    const id = ctx.getImageData(0, 0, c.width, c.height);
-    const d  = id.data;
-    for (let i = 0; i < d.length; i += 4) {
-      const r = d[i], g = d[i+1], b = d[i+2];
-      // Only touch near-white pixels (all channels > 230)
-      if (r > 230 && g > 230 && b > 230) {
-        const w = Math.min(r, g, b);           // 230–255 range
-        d[i+3] = Math.round((255 - w) / 25 * 255); // smooth fade to 0 at pure white
-      }
-    }
-    ctx.putImageData(id, 0, 0);
-    img.src = c.toDataURL('image/png');
-  } catch(e) {
-    console.warn('Logo bg removal skipped:', e);
-  }
-}
-
-function processLogo(id) {
-  const img = document.getElementById(id);
-  if (!img) return;
-  if (img.complete && img.naturalWidth) { removeWhiteBg(img); }
-  else img.addEventListener('load', () => removeWhiteBg(img));
-}
-
 // ── Stars ──────────────────────────────────────────────────────────────
 (function() {
   const wrap = document.getElementById('stars');
@@ -1648,10 +1625,6 @@ function processLogo(id) {
     wrap.appendChild(s);
   }
 })();
-
-processLogo('hero-logo');
-processLogo('nav-logo');
-processLogo('footer-logo');
 
 // ── Navbar scroll ──────────────────────────────────────────────────────
 const nav = document.getElementById('nav');

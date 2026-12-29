@@ -38,19 +38,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            heading: ['Playfair Display', 'serif'],
-            body: ['Inter', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
 
   <style>
     :root {
@@ -148,7 +135,7 @@
         radial-gradient(ellipse 55% 70% at 92% 55%, rgba(95,25,190,.30) 0%, transparent 55%),
         radial-gradient(ellipse 90% 35% at 50% 108%, rgba(4,2,12,.98) 0%, transparent 65%),
         linear-gradient(168deg, rgba(7,5,21,.88) 0%, rgba(16,8,48,.82) 35%, rgba(12,15,56,.82) 65%, rgba(6,9,16,.92) 100%),
-        url('brand_assets/Magic Kingdom Picture.jpg') center/cover no-repeat;
+        url('brand_assets/magic-kingdom-hero.webp') center/cover no-repeat;
       position:relative; overflow:hidden;
       min-height:72vh;
       display:flex; align-items:center; justify-content:center;
@@ -238,6 +225,7 @@
     @keyframes float-y { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-16px)} }
     .float { animation:float-y 5s ease-in-out infinite; }
   </style>
+  <link rel="stylesheet" href="tailwind.css" />
 </head>
 <body>
 
@@ -254,7 +242,7 @@
 
     <a href="index.html" class="flex-shrink-0">
       <img id="nav-logo"
-           src="brand_assets/MAgic Logo en rgb-01.png"
+           src="brand_assets/logo-web.png"
            alt="Magic Tours Planner" class="h-[110px] object-contain" crossorigin="anonymous" />
     </a>
 
@@ -264,6 +252,7 @@
       <a href="index.html#nosotros"  class="nav-link" data-es="Nosotros"         data-en="About Us"        >Nosotros</a>
       <a href="index.html#grupos"    class="nav-link" data-es="Grupos &amp; Eventos" data-en="Groups &amp; Events">Grupos &amp; Eventos</a>
       <a href="payment-plans.html"   class="nav-link active" data-es="Planes de Pago" data-en="Payment Plans">Planes de Pago</a>
+      <a href="guias.html" class="nav-link" data-es="Guías" data-en="Guides">Guías</a>
       <a href="index.html#contacto"  class="nav-link" data-es="Contacto"         data-en="Contact"         >Contacto</a>
       <div class="lang-wrap">
         <button class="lang-btn on" id="btn-es" onclick="setLang('es')">ES</button>
@@ -356,9 +345,9 @@
         <h3 class="text-xl font-bold text-gray-900 mb-3"
             data-es="Reserva con $200" data-en="$200 Deposit">Reserva con $200</h3>
         <p class="text-gray-500 text-sm leading-relaxed"
-           data-es="Un depósito de solo $200 asegura tus fechas y bloquea tu paquete. Sin riesgo ni compromisos extras."
-           data-en="A deposit of just $200 locks in your dates and secures your package. No risk, no extra commitments.">
-          Un depósito de solo $200 asegura tus fechas y bloquea tu paquete. Sin riesgo ni compromisos extras.
+           data-es="Un depósito de solo $200 asegura tus fechas y bloquea tu paquete. Aplican las condiciones de cancelación de Disney."
+           data-en="A deposit of just $200 locks in your dates and secures your package. Disney's cancellation terms apply.">
+          Un depósito de solo $200 asegura tus fechas y bloquea tu paquete. Aplican las condiciones de cancelación de Disney.
         </p>
       </div>
 
@@ -511,7 +500,7 @@
 
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 reveal">
       <div class="park-chip">
-        <img src="brand_assets/Magic Kingdom Picture.jpg" alt="Magic Kingdom" class="park-thumb" />
+        <img src="brand_assets/magic-kingdom-hero.webp" alt="Magic Kingdom" class="park-thumb" />
         <span>Magic Kingdom</span>
       </div>
       <div class="park-chip">
@@ -688,7 +677,7 @@
 
       <div class="md:col-span-2">
         <img id="footer-logo"
-             src="brand_assets/MAgic Logo en rgb-01.png"
+             src="brand_assets/logo-web.png"
              alt="Magic Tours Planner" class="h-24 object-contain mb-4" crossorigin="anonymous" />
         <p class="text-white/55 text-sm leading-relaxed max-w-sm mb-6"
            data-es="Tu planificador autorizado de vacaciones Disney. Especializados en familias latinas, grupos y eventos especiales. Magia a Tu Manera."
@@ -738,7 +727,7 @@
          data-en="© 2026 Magic Tours Planner. All rights reserved.">
         © 2026 Magic Tours Planner. Todos los derechos reservados.
       </p>
-      <p class="text-white/35 text-xs"><a href="privacidad.html" class="underline hover:text-white" data-es="Privacidad" data-en="Privacy">Privacidad</a> · <a href="terminos.html" class="underline hover:text-white" data-es="Términos" data-en="Terms">Términos</a></p>
+      <p class="text-white/35 text-xs"><a href="guias.html" class="underline hover:text-white" data-es="Guías" data-en="Guides">Guías</a> · <a href="privacidad.html" class="underline hover:text-white" data-es="Privacidad" data-en="Privacy">Privacidad</a> · <a href="terminos.html" class="underline hover:text-white" data-es="Términos" data-en="Terms">Términos</a></p>
       <p class="text-white/25 text-xs italic"
          data-es="Magic Tours Planner no está afiliado con The Walt Disney Company."
          data-en="Magic Tours Planner is not affiliated with The Walt Disney Company.">

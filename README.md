@@ -1,3 +1,6 @@
+> **Tailwind está compilado** en `tailwind.css`. Si agregas clases nuevas a `index.html` o `payment-plans.html`, vuelve a generarlo:
+> `npx tailwindcss@3.4.17 -i <archivo con @tailwind base/components/utilities> --content index.html,payment-plans.html -o tailwind.css --minify` (fuentes `heading` = Playfair Display, `body` = Inter).
+
 # Magic Tour Planner - Premium Travel Agency Website
 
 Un sitio web profesional y optimizado para conversión, diseñado para Magic Tour Planner - agencia especializada en viajes a Disney y Orlando para equipos deportivos y familias hispanas.
