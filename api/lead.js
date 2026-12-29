@@ -37,6 +37,7 @@ module.exports = async (req, res) => {
 
   try {
     const tags = ['sitio-web'];
+    if (b.utm && b.utm.utm_medium === 'paid') tags.push('anuncio');
     if (b.offers === true) tags.push('acepta-ofertas');
     const up = await ghl('/contacts/upsert', {
       locationId,
@@ -56,6 +57,7 @@ module.exports = async (req, res) => {
       ['Fecha aproximada', clip(b.date, 20)],
       ['Mensaje', clip(b.message, 1500)],
       ['Idioma', b.lang === 'en' ? 'English' : 'Español'],
+      ['Anuncio (UTM)', clip(Object.entries(b.utm && typeof b.utm === 'object' ? b.utm : {}).filter(([k]) => /^utm_[a-z]+$/.test(k)).map(([k, v]) => `${k}=${clip(v, 80)}`).join(' '), 400)],
       ['Acepta ofertas', b.offers === true ? 'Sí' : 'No'],
     ].filter(([, v]) => v);
     extra.push(ghl(`/contacts/${contactId}/notes`, {

@@ -1387,6 +1387,12 @@ See
       </p>
     </div>
 
+    <div class="reveal mb-6 text-center" style="border-radius:20px;padding:22px 24px;background:linear-gradient(135deg,#4C1D95,#7C3AED);color:#fff;">
+      <p class="font-heading text-2xl font-bold mb-1" data-es="Hasta $250 menos por noche en tu paquete Disney 2027" data-en="Up to $250 off per night on your 2027 Disney package">Hasta $250 menos por noche en tu paquete Disney 2027</p>
+      <p class="mb-2" data-es="Y te armo el plan completo gratis." data-en="And I build your full plan for free.">Y te armo el plan completo gratis.</p>
+      <p class="text-xs" style="opacity:.85" data-es="Paquetes de hotel y boletos de 4 noches o más, hoteles y fechas seleccionadas, estadías del 3 de enero al 28 de julio de 2027. El ahorro depende del hotel. Cupo limitado." data-en="Room and ticket packages of 4 nights or more, select hotels and dates, stays January 3 to July 28, 2027. Savings depend on the hotel. Limited availability.">Paquetes de hotel y boletos de 4 noches o más, hoteles y fechas seleccionadas, estadías del 3 de enero al 28 de julio de 2027. El ahorro depende del hotel. Cupo limitado.</p>
+    </div>
+
     <div class="reveal glass-panel" style="border-radius:28px;padding:40px 36px; box-shadow:0 10px 60px rgba(124,58,237,.15);">
 
       <form id="quote-form" onsubmit="handleForm(event)">
@@ -1778,6 +1784,7 @@ function handleForm(e) {
       lang: document.documentElement.lang,
       offers: document.getElementById('f-offers').checked,
       company: document.getElementById('f-company').value,
+      utm: Object.fromEntries([...new URLSearchParams(location.search)].filter(([k]) => k.startsWith('utm_'))),
     }),
   }).catch(() => {});
 
